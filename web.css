@@ -1,0 +1,27 @@
+nav{
+    background-color: darkgreen;
+    padding: 50px;
+    font-size: x-large;
+    text-decoration-line: none;
+    font-style: normal;
+    text-align: center;
+}
+body{
+    background: black;
+    color: white;
+}
+a{
+    text-decoration: none;
+    justify-content: space-between;
+    font-size: xx-large;
+    padding-inline: 7px;
+    color: black;
+
+}
+a:hover:active{
+color: darkred;
+
+}
+a:hover{
+    color:white;
+}
